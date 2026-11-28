@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free Google Ads Budget Calculator by ShakawatHub. Estimate clicks, conversions, CPC, CPA, revenue and ROAS.">
+    <meta name="author" content="ShakawatHub">
+    <title>Google Ads Budget Calculator | ShakawatHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <a class="brand" href="https://shakawathub.com/">Shakawat<span>Hub</span></a>
+        <p>Your Digital Growth Starts With Us.</p>
+    </div>
+</header>
+
+<main class="container">
+    <section class="hero">
+        <span class="tag">FREE PPC PLANNING TOOL</span>
+        <h1>Google Ads Budget Calculator</h1>
+        <p>Estimate your advertising performance before launching your campaign.</p>
+    </section>
+
+    <div class="calculator">
+        <section class="panel">
+            <h2>Campaign Inputs</h2>
+            <form id="calculatorForm">
+
+                <label for="currency">Currency</label>
+                <select id="currency">
+                    <option value="USD">USD - US Dollar</option>
+                    <option value="BDT">BDT - Bangladeshi Taka</option>
+                    <option value="GBP">GBP - British Pound</option>
+                    <option value="EUR">EUR - Euro</option>
+                    <option value="INR">INR - Indian Rupee</option>
+                </select>
+                <small>Currency changes formatting only.</small>
+
+                <label for="budget">Total Advertising Budget</label>
+                <input type="number" id="budget" value="500" min="0.01" max="1000000000000" step="any" required>
+                <small>Total amount you plan to spend.</small>
+
+                <label for="cpc">Average Cost Per Click (CPC)</label>
+                <input type="number" id="cpc" value="1" min="0.0001" max="1000000000000" step="any" required>
+                <small>Estimated cost of a single ad click.</small>
+
+                <label for="conversionRate">Conversion Rate (%)</label>
+                <input type="number" id="conversionRate" value="5" min="0" max="100" step="any" required>
+                <small>Percentage of clicks that convert.</small>
+
+                <label for="conversionValue">Revenue Per Conversion</label>
+                <input type="number" id="conversionValue" value="50" min="0" max="1000000000000" step="any" required>
+                <small>Average revenue generated per conversion.</small>
+
+                <button type="submit">Calculate Results</button>
+                <button type="reset" class="secondary">Reset Calculator</button>
+                <p id="error" role="alert"></p>
+            </form>
+        </section>
+
+        <section class="panel" aria-live="polite">
+            <h2>Estimated Results</h2>
+
+            <div class="results">
+                <div class="metric">
+                    <span>Estimated Clicks</span>
+                    <strong id="clicks">500</strong>
+                </div>
+
+                <div class="metric">
+                    <span>Estimated Conversions</span>
+                    <strong id="conversions">25</strong>
+                </div>
+
+                <div class="metric">
+                    <span>Cost Per Acquisition</span>
+                    <strong id="cpa">$20.00</strong>
+                </div>
+
+                <div class="metric">
+                    <span>Estimated Revenue</span>
+                    <strong id="revenue">$1,250.00</strong>
+                </div>
+
+                <div class="metric highlight">
+                    <span>Estimated ROAS</span>
+                    <strong id="roas">2.50x</strong>
+                </div>
+
+                <div class="metric">
+                    <span>Revenue Minus Ad Spend</span>
+                    <strong id="net">$750.00</strong>
+                </div>
+            </div>
+
+            <p class="notice">
+                Results are estimates, not guaranteed outcomes.
+                Revenue minus ad spend excludes product costs, taxes and other expenses.
+            </p>
+        </section>
+    </div>
+
+    <section class="panel explanation">
+        <h2>How Does It Work?</h2>
+        <p><strong>Clicks:</strong> Budget divided by CPC.</p>
+        <p><strong>Conversions:</strong> Clicks multiplied by conversion rate.</p>
+        <p><strong>CPA:</strong> Budget divided by conversions.</p>
+        <p><strong>Revenue:</strong> Conversions multiplied by revenue per conversion.</p>
+        <p><strong>ROAS:</strong> Revenue divided by advertising spend.</p>
+        <p><strong>Revenue Minus Ad Spend:</strong> Revenue minus advertising budget.</p>
+    </section>
+
+    <section class="cta">
+        <h2>Need Help With Google Ads?</h2>
+        <p>Explore Google Ads and Conversion Tracking services from ShakawatHub.</p>
+        <a href="https://shakawathub.com/">Visit ShakawatHub</a>
+    </section>
+</main>
+
+<footer>
+    <p>Developed for ShakawatHub | MIT License</p>
+    <a href="https://github.com/ShakawatHub/google-ads-budget-calculator">View Source Code on GitHub</a>
+    <p>Independent tool. Not affiliated with Google.</p>
+</footer>
+
+</body>
+</html>
